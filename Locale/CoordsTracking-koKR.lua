@@ -1,3 +1,6 @@
+-----------------------------------------------------------------------
+-- Coordinates Tracking localization - koKR
+-----------------------------------------------------------------------
 local L = LibStub("AceLocale-3.0"):NewLocale("CoordsTracking", "koKR", false)
 
 if not L then return end

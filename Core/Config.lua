@@ -1,15 +1,11 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Coordinates Tracking configuration options.
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
 local pairs = _G.pairs
--- Libraries
 local math = _G.math
 local modf = math.modf
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
+
 ---@type string, CoordinatesTrackingPrivate
 local _, private = ...
 local LibStub = _G.LibStub;

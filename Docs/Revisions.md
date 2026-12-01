@@ -1,5 +1,9 @@
 ﻿# Revision History
 
+## v2.47 (Dec. 01, 2026)
+- ToC update to support WoW 12.1.7
+- Fixed key binding's string to reflect the correct localized text
+
 ## v2.46 (Nov. 10, 2026)
 - Instances and garrisons are now handled the same way for the on-screen frame, zone tooltip and coordinates (all follow "Show in dungeon")
 - Coordinates shown in instances now use the configured accuracy and localized separator instead of a fixed "0.0, 0.0", and show the real position when the game provides one

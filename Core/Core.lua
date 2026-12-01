@@ -1,5 +1,5 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Coordinates Tracking core functionality.
 -----------------------------------------------------------------------
 ---@type string, CoordinatesTrackingPrivate
 local FOLDER_NAME, private = ...
