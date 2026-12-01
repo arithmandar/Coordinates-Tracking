@@ -1,13 +1,8 @@
 -----------------------------------------------------------------------
--- Upvalued Lua API.
+-- Coordinates Tracking constants.
 -----------------------------------------------------------------------
--- Functions
 local _G = getfenv(0)
--- Libraries
 
--- ----------------------------------------------------------------------------
--- AddOn namespace.
--- ----------------------------------------------------------------------------
 ---@type string, CoordinatesTrackingPrivate
 local _, private = ...
 private.addon_name = "CoordsTracking"

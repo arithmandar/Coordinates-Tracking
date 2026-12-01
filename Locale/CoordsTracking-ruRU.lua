@@ -1,4 +1,7 @@
-﻿local L = LibStub("AceLocale-3.0"):NewLocale("CoordsTracking", "ruRU", false)
+﻿-----------------------------------------------------------------------
+-- Coordinates Tracking localization - ruRU
+-----------------------------------------------------------------------
+local L = LibStub("AceLocale-3.0"):NewLocale("CoordsTracking", "ruRU", false)
 
 if not L then return end
 

@@ -1,4 +1,7 @@
-﻿local AceLocale = LibStub:GetLibrary("AceLocale-3.0")
+﻿-----------------------------------------------------------------------
+-- Coordinates Tracking localization - enUS
+-----------------------------------------------------------------------
+local AceLocale = LibStub:GetLibrary("AceLocale-3.0")
 local L = AceLocale:NewLocale("CoordsTracking", "enUS", true, true)
 
 if L then

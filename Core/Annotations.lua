@@ -17,6 +17,7 @@
 ---Project ID of the WoW Classic "Forever" client. Only defined on that client.
 ---@type integer?
 WOW_PROJECT_CAMELOT = nil
+WOW_PROJECT_MISTS_CLASSIC = nil
 
 ---Legacy (pre-Dragonflight) Interface Options API. Only present on some Classic clients.
 ---@type (fun(panel: Frame|string))?
